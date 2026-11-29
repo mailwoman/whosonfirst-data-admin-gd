@@ -9,6 +9,18 @@
     "geom:bbox":"-61.45321,12.48925,-61.45321,12.48925",
     "geom:latitude":12.48925,
     "geom:longitude":-61.45321,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Beausejour",
+    "gn:country_code":"GD",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949696,
+    "gn:latitude":12.48925,
+    "gn:longitude":-61.45321,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Beausejour",
+    "gn:timezone":"America/Grenada",
     "iso:country":"GD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671605 (Carriacou and Petite Martinique), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949696: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949696"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895027993,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932511,
     "wof:name":"Beausejour",
     "wof:parent_id":85671605,
     "wof:placetype":"locality",
