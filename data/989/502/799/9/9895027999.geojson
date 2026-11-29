@@ -9,6 +9,18 @@
     "geom:bbox":"-61.44928,12.47203,-61.44928,12.47203",
     "geom:latitude":12.47203,
     "geom:longitude":-61.44928,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"La Resouc",
+    "gn:country_code":"GD",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037110,
+    "gn:latitude":12.47203,
+    "gn:longitude":-61.44928,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"La Resouc",
+    "gn:timezone":"America/Grenada",
     "iso:country":"GD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671605 (Carriacou and Petite Martinique), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037110"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895027999,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932511,
     "wof:name":"La Resouc",
     "wof:parent_id":85671605,
     "wof:placetype":"locality",

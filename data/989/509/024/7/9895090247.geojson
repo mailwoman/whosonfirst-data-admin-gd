@@ -9,6 +9,18 @@
     "geom:bbox":"-61.38342,12.52523,-61.38342,12.52523",
     "geom:latitude":12.52523,
     "geom:longitude":-61.38342,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Madame Pierre",
+    "gn:country_code":"GD",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949709,
+    "gn:latitude":12.52523,
+    "gn:longitude":-61.38342,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Madame Pierre",
+    "gn:timezone":"America/Grenada",
     "iso:country":"GD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671605 (Carriacou and Petite Martinique), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949709"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090247,
-    "wof:lastmodified":1795746178,
+    "wof:lastmodified":1795932511,
     "wof:name":"Madame Pierre",
     "wof:parent_id":85671605,
     "wof:placetype":"locality",

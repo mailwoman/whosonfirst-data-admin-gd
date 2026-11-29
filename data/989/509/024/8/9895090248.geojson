@@ -9,6 +9,18 @@
     "geom:bbox":"-61.43738,12.52247,-61.43738,12.52247",
     "geom:latitude":12.52247,
     "geom:longitude":-61.43738,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Petit Carenage",
+    "gn:country_code":"GD",
+    "gn:dem":58,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949711,
+    "gn:latitude":12.52247,
+    "gn:longitude":-61.43738,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Petit Carenage",
+    "gn:timezone":"America/Grenada",
     "iso:country":"GD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671605 (Carriacou and Petite Martinique), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949711"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090248,
-    "wof:lastmodified":1795746178,
+    "wof:lastmodified":1795932511,
     "wof:name":"Petit Carenage",
     "wof:parent_id":85671605,
     "wof:placetype":"locality",
